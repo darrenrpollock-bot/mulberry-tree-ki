@@ -597,6 +597,44 @@ export const PRACTICAL = {
   ],
 };
 
+// ─── INTEREST IMAGES ────────────────────────────────────────────────────────
+export const INTEREST_IMAGES = {
+  wildlife: 'https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=800&q=80',
+  nature:   'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80',
+  beaches:  'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
+  food:     'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80',
+  adventure:'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800&q=80',
+};
+
+// ─── BEFORE YOU ARRIVE CHECKLIST ─────────────────────────────────────────────
+export const CHECKLIST = [
+  { icon: '🚢', text: 'Book SeaLink ferry — especially Dec–Jan', link: 'https://www.sealink.com.au' },
+  { icon: '🚗', text: 'Reserve a hire car at Kingscote or Penneshaw', link: null },
+  { icon: '🗺️', text: 'Download offline maps (Google Maps / Maps.me)', link: null },
+  { icon: '🎫', text: 'Buy Flinders Chase National Park pass online', link: 'https://www.parks.sa.gov.au' },
+  { icon: '🌡️', text: 'Pack layers — KI weather changes fast', link: null },
+  { icon: '📶', text: 'Activate Telstra roaming or buy a SIM in Kingscote', link: null },
+  { icon: '🐚', text: 'Book Seal Bay guided tour in advance (peak season)', link: 'https://www.sealbay.sa.gov.au' },
+  { icon: '⛽', text: 'Fill up fuel before leaving Kingscote westbound', link: null },
+];
+
+// ─── EMERGENCY & USEFUL CONTACTS ─────────────────────────────────────────────
+export const EMERGENCY_CONTACTS = [
+  { label: 'Emergency (Police / Fire / Ambulance)', number: '000', emergency: true },
+  { label: 'KI Health Service — Kingscote Hospital', number: '(08) 8553 4200', emergency: false },
+  { label: 'KI Council', number: '(08) 8553 4500', emergency: false },
+  { label: 'SeaLink (ferry bookings & info)', number: '13 13 01', emergency: false },
+  { label: 'RAA Roadside Assist', number: '13 11 11', emergency: false },
+];
+
+// ─── SEASON GUIDE ────────────────────────────────────────────────────────────
+export const SEASON_GUIDE = [
+  { season: 'Summer', months: 'Dec–Feb', icon: '☀️', desc: 'Peak season. Hot days, long evenings. Book everything 3+ months ahead.', color: '#E8A020' },
+  { season: 'Autumn', months: 'Mar–May', icon: '🍂', desc: 'The sweet spot. Mild temps, harvest season, fewer crowds.', color: '#B85C38' },
+  { season: 'Winter', months: 'Jun–Aug', icon: '🌧️', desc: 'Whale watching, uncrowded, budget-friendly. Cooler and wetter.', color: '#4A7FA5' },
+  { season: 'Spring', months: 'Sep–Nov', icon: '🌸', desc: 'Wildflowers, wildlife babies, mild temperatures. Can be showery.', color: '#5A9E6A' },
+];
+
 // ─── LOCAL TIPS ─────────────────────────────────────────────────────────────
 export const LOCAL_TIPS = [
   {
